@@ -19,14 +19,19 @@
 
 <samp>
 	<h3 align="center">
-		<a href="https://github.com/JoaoVLima?tab=repositories&q=python&type=&language=&sort=" target="_blank" rel="noopener noreferrer">
-			<img align="center" alt="Python" width="30px" src="https://github.com/JoaoVLima/JoaoVLima/blob/master/assets/python.svg"/>
-			<span>Python Projects</span>
-		</a>
-		|
 		<a href="https://github.com/JoaoVLima?tab=repositories&q=java&type=&language=&sort=" target="_blank" rel="noopener noreferrer">
 			<img align="center" alt="Java" width="30px" src="https://github.com/JoaoVLima/JoaoVLima/blob/master/assets/java.svg"/>
 			<span>Java Projects</span>
+		</a>
+		|
+<!-- 		<a href="https://github.com/JoaoVLima?tab=repositories&q=c%23&type=&language=&sort=" target="_blank" rel="noopener noreferrer">
+			<img align="center" alt="C-Sharp" width="30px" src="https://github.com/JoaoVLima/JoaoVLima/blob/master/assets/csharp.svg"/>
+			<span>C# Projects</span>
+		</a>
+		| -->
+		<a href="https://github.com/JoaoVLima?tab=repositories&q=python&type=&language=&sort=" target="_blank" rel="noopener noreferrer">
+			<img align="center" alt="Python" width="30px" src="https://github.com/JoaoVLima/JoaoVLima/blob/master/assets/python.svg"/>
+			<span>Python Projects</span>
 		</a>
 		|
 		<a href="https://github.com/JoaoVLima?tab=repositories&q=typescript&type=&language=&sort=" target="_blank" rel="noopener noreferrer">
