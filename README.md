@@ -1,43 +1,50 @@
-<h1 align="center">
-	<samp>Hello World!</samp><img src="https://github.com/JoaoVLima/JoaoVLima/blob/master/assets/Hi.gif" height="30px" width="30px"> <img src="https://github.com/JoaoVLima/JoaoVLima/blob/master/assets/Earth.gif" height="30px" width="30px">
-</h1>
-<samp>
-	<h3 align="center">
-		I'm <b><a rel="nofollow noopener noreferrer" target="_blank" href="http://limadeveloper.com">João Lima</a></b>.
-		<br>
-		I'm a Software Engineer based in Brazil.
-		<br>
-		<a href="https://www.linkedin.com/in/limadeveloper/" target="_blank" rel="noopener noreferrer"><img align="center" alt="LinkedIn" width="30px" src="https://github.com/JoaoVLima/JoaoVLima/blob/master/assets/linkedin-tile.svg"/></a>
-<!-- 		<a href="https://www.twitch.tv/limacode" target="_blank" rel="noopener noreferrer"><img align="center" alt="Twitch" width="30px" src="https://github.com/JoaoVLima/JoaoVLima/blob/master/assets/twitch-tile.svg"/></a> -->
-<!-- 		<a href="https://www.youtube.com/channel/UC-X2JGoH2c8T-87RnC5t5UA" target="_blank" rel="noopener noreferrer"><img align="center" alt="Youtube" width="30px" src="https://github.com/JoaoVLima/JoaoVLima/blob/master/assets/youtube-tile.svg"/></a> -->
-<!-- 		<a href="https://twitter.com/code_lima" target="_blank" rel="noopener noreferrer"><img align="center" alt="Twitter" width="30px" src="https://github.com/JoaoVLima/JoaoVLima/blob/master/assets/twitter-tile.svg"/></a> -->
-		<a href="mailto:joao@limadeveloper.com" target="_blank" rel="noopener noreferrer"><img align="center" alt="Gmail" width="30px" src="https://github.com/JoaoVLima/JoaoVLima/blob/master/assets/gmail-tile.svg"/></a>
-	</h3>
-</samp>
+<!-- GitHub Profile README for JoaoVLima -->
 
-<h2> </h2>
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/JoaoVLima" width="120" alt="JoaoVLima avatar" style="border-radius:50%">
+  <h2 align="center">Joao Lima</h2>
+  <p align="center">
+    <a href="https://limadeveloper.com">limadeveloper.com</a> &nbsp;|&nbsp;
+    <a href="https://github.com/JoaoVLima">GitHub</a> &nbsp;|&nbsp;
+    <a href="https://linkedin.com/in/limadeveloper">LinkedIn</a> &nbsp;|&nbsp;
+    <a href="mailto:joao@limadeveloper.com">Email</a>
+  </p>
+</p>
 
-<samp>
-	<h3 align="center">
-		<a href="https://github.com/JoaoVLima?tab=repositories&q=java&type=&language=&sort=" target="_blank" rel="noopener noreferrer">
-			<img align="center" alt="Java" width="30px" src="https://github.com/JoaoVLima/JoaoVLima/blob/master/assets/java.svg"/>
-			<span>Java Projects</span>
-		</a>
-		|
-<!-- 		<a href="https://github.com/JoaoVLima?tab=repositories&q=c%23&type=&language=&sort=" target="_blank" rel="noopener noreferrer">
-			<img align="center" alt="C-Sharp" width="30px" src="https://github.com/JoaoVLima/JoaoVLima/blob/master/assets/csharp.svg"/>
-			<span>C# Projects</span>
-		</a>
-		| -->
-		<a href="https://github.com/JoaoVLima?tab=repositories&q=python&type=&language=&sort=" target="_blank" rel="noopener noreferrer">
-			<img align="center" alt="Python" width="30px" src="https://github.com/JoaoVLima/JoaoVLima/blob/master/assets/python.svg"/>
-			<span>Python Projects</span>
-		</a>
-		|
-		<a href="https://github.com/JoaoVLima?tab=repositories&q=typescript&type=&language=&sort=" target="_blank" rel="noopener noreferrer">
-			<img align="center" alt="Typescript" width="30px" src="https://github.com/JoaoVLima/JoaoVLima/blob/master/assets/typescript.svg"/>
-			<span>Typescript Projects</span>
-		</a>
-	</h3>
-</samp>
+---
 
+### 👋 About Me
+
+Back-End Developer with 4+ years of experience building scalable and reliable applications using **Python (Django)**, REST APIs, and data integration pipelines. Skilled in relational and NoSQL databases, system integration, and cloud platforms (AWS, GCP). Strong background in e-commerce, retail, and BI solutions. Passionate about delivering clean, maintainable code and collaborating in agile teams to design distributed systems and improve data-driven products.
+
+---
+
+### 🛠️ Skills
+
+- **Programming:** Python (Django), Node.js, TypeScript, JavaScript, Java
+- **Frameworks:** Django, React, SpringBoot
+- **Databases:** PostgreSQL, MongoDB, MySQL, Redis
+- **Data / ETL:** Pentaho, Data Modeling, BI Solutions
+- **APIs:** REST API Design, Swagger Documentation, System Integration
+- **Cloud / DevOps:** AWS, GCP, Linux, Git, CI/CD
+- **Soft Skills:** Problem-Solving, Agile Scrum, Distributed Systems, Collaboration, Documentation
+
+---
+
+### 🚀 Featured Project
+
+#### [limadeveloper](https://github.com/JoaoVLima/limadeveloper)
+Personal portfolio and showcase of my best work, built with Python/Django, React, and PostgreSQL.  
+Check it out for code samples, project highlights, and more!
+
+---
+
+### 🎸 Fun Facts
+
+- 🥁 I play drums and make music in my free time.
+- 🖼️ I enjoy creating 3D art and exploring digital creativity.
+- Always learning, always building!
+
+---
+
+<!-- Last update: 2025-09-16 -->
